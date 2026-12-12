@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7E1A1F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>丁未羊年 · 三条动态海报</title>
+<style>
+  :root{--red:#8A1B21;--red-d:#5E1114;--cream:#F7E8C2;--gold:#E8C77B}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100dvh;
+    background:radial-gradient(120% 70% at 50% 0%,#9C222A 0%,var(--red) 42%,var(--red-d) 100%);
+    color:var(--cream);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    padding:0 0 calc(30px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:0 16px}
+  header{padding:calc(26px + env(safe-area-inset-top)) 0 14px;text-align:center}
+  .kicker{font-size:12px;letter-spacing:.42em;text-indent:.42em;color:rgba(247,232,194,.6);margin-bottom:12px}
+  h1{margin:0;font-size:30px;line-height:1.16;font-weight:800;letter-spacing:.06em}
+  h1 em{font-style:normal;color:var(--gold)}
+  .sub{margin:12px 0 0;font-size:12.5px;line-height:1.75;color:rgba(247,232,194,.66)}
+  .sub b{font-weight:600;color:rgba(247,232,194,.92)}
+
+  .card{margin:20px 0 0;border-radius:20px;overflow:hidden;background:rgba(0,0,0,.16);
+    border:1px solid rgba(247,232,194,.12);
+    box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
+  .frame{position:relative;background:#5c1013;aspect-ratio:1080/1526}
+  video{display:block;width:100%;height:100%;object-fit:cover;background:#5c1013}
+
+  .snd{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border:0;border-radius:50%;
+    background:rgba(20,8,8,.52);color:var(--cream);font-size:17px;line-height:44px;text-align:center;
+    padding:0;transition:transform .18s ease,background .2s ease}
+  .snd:active{transform:scale(.92)}
+  .snd.on{background:rgba(232,199,123,.92);color:#5c1013}
+
+  .badge{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+    background:rgba(20,6,6,.28);pointer-events:none}
+  .badge i{width:64px;height:64px;border-radius:50%;background:rgba(247,232,194,.94);
+    color:#7E1A1F;font-style:normal;font-size:24px;line-height:64px;text-align:center;
+    box-shadow:0 6px 20px rgba(0,0,0,.35);padding-left:4px}
+  .card.paused .badge{display:flex}
+
+  .meta{display:flex;align-items:baseline;gap:9px;padding:14px 16px 15px}
+  .meta i{width:8px;height:8px;border-radius:50%;flex:none;transform:translateY(-2px)}
+  .meta h2{margin:0;font-size:19px;font-weight:800;letter-spacing:.08em}
+  .meta span{margin-left:auto;font-size:11.5px;letter-spacing:.08em;color:rgba(247,232,194,.55)}
+
+  .hint{margin:24px 0 0;padding:13px 16px;border-radius:14px;
+    border:1px dashed rgba(247,232,194,.22);font-size:12px;line-height:1.8;
+    color:rgba(247,232,194,.6);text-align:center}
+  footer{margin-top:22px;text-align:center;font-size:11px;letter-spacing:.3em;color:rgba(247,232,194,.32)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">丁 未 羊 年 · 2 0 2 7</div>
+    <h1>三条<em>动态</em>海报</h1>
+    <p class="sub">点画面播放 · 点右下角喇叭开声音<br>每条 <b>8 秒</b>无缝循环 · 向下滑动看下一条</p>
+  </header>
+
+  <section class="card">
+    <div class="frame">
+      <video playsinline muted loop preload="metadata" poster="cover0.jpg" src="v1.mp4"></video>
+      <div class="badge"><i>▶</i></div>
+      <button class="snd" aria-label="声音">🔇</button>
+    </div>
+    <div class="meta"><i style="background:#C2555A"></i><h2>好运绵绵</h2><span>好运红 · 8s</span></div>
+  </section>
+
+  <section class="card">
+    <div class="frame">
+      <video playsinline muted loop preload="metadata" poster="cover1.jpg" src="v2.mp4"></video>
+      <div class="badge"><i>▶</i></div>
+      <button class="snd" aria-label="声音">🔇</button>
+    </div>
+    <div class="meta"><i style="background:#6EBA2E"></i><h2>福气绵绵</h2><span>福气绿 · 8s</span></div>
+  </section>
+
+  <section class="card">
+    <div class="frame">
+      <video playsinline muted loop preload="metadata" poster="cover2.jpg" src="v3.mp4"></video>
+      <div class="badge"><i>▶</i></div>
+      <button class="snd" aria-label="声音">🔇</button>
+    </div>
+    <div class="meta"><i style="background:#5EB8E8"></i><h2>羊财广进</h2><span>羊财蓝 · 8s</span></div>
+  </section>
+
+  <p class="hint">画面随滑动自动播放，静音起播更稳妥；<br>点一下画面即可播放/暂停，点喇叭开声音。</p>
+  <footer>羊 年 系 列 · 扫 码 观 看</footer>
+</div>
+
+<script>
+(function(){
+  const cards = [].slice.call(document.querySelectorAll('.card'));
+  const vids  = cards.map(c => c.querySelector('video'));
+  const btns  = cards.map(c => c.querySelector('.snd'));
+  let soundIdx = -1;
+
+  function sync(){
+    vids.forEach(function(v,i){
+      v.muted = (i !== soundIdx);
+      btns[i].classList.toggle('on', i === soundIdx);
+      btns[i].textContent = (i === soundIdx) ? '🔊' : '🔇';
+    });
+  }
+  function refresh(){
+    vids.forEach(function(v,i){ cards[i].classList.toggle('paused', v.paused); });
+  }
+
+  function play(i){
+    const p = vids[i].play();
+    if (p && p.catch) p.catch(function(){ refresh(); });
+    refresh();
+  }
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        const i = cards.indexOf(e.target), v = vids[i];
+        if (!v) return;
+        if (e.isIntersecting && e.intersectionRatio > 0.55) { play(i); }
+        else { v.pause(); }
+      });
+    }, {threshold:[0, .55, .9]});
+    cards.forEach(function(c){ io.observe(c); });
+  } else {
+    vids.forEach(function(v,i){ play(i); });
+  }
+
+  btns.forEach(function(b,i){
+    b.addEventListener('click', function(ev){
+      ev.stopPropagation();
+      soundIdx = (soundIdx === i) ? -1 : i;
+      sync();
+      if (soundIdx === i) play(i);
+    });
+  });
+
+  vids.forEach(function(v,i){
+    v.addEventListener('click', function(){
+      if (v.paused) { play(i); return; }
+      soundIdx = (soundIdx === i) ? -1 : i;
+      sync();
+    });
+    v.addEventListener('play', refresh);
+    v.addEventListener('pause', refresh);
+    v.addEventListener('loadeddata', refresh);
+  });
+
+  document.addEventListener('touchstart', function once(){
+    document.removeEventListener('touchstart', once);
+    refresh();
+  }, {passive:true});
+
+  sync();
+  refresh();
+})();
+</script>
+</body>
+</html>
